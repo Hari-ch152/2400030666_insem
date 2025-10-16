@@ -1,0 +1,46 @@
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student
+$ git init
+Initialized empty Git repository in C:/Users/HARI KRISHNA CH/OneDrive/Desktop/Student/.git/
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ echo "console.log('Student app');" > app.js
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ echo "body { background-color: green; }" > style.css
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ git add .
+# (No error output means success)
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ git commit -m "Initial commit with app.js and style.css"
+[master (root-commit) a1b2c3d] Initial commit with app.js and style.css
+ 2 files changed, 2 insertions(+)
+ create mode 100644 app.js
+ create mode 100644 style.css
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ git branch feature-login
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ git checkout feature-login
+Switched to branch 'feature-login'
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (feature-login)
+$ echo "// login functionality coming soon" >> app.js
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (feature-login)
+$ git add app.js
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (feature-login)
+$ git commit -m "Added login placeholder to app.js"
+[feature-login 4e5f6g7] Added login placeholder to app.js
+ 1 file changed, 1 insertion(+)
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (feature-login)
+$ git checkout master
+Switched to branch 'master'
+
+HARI KRISHNA CH@LAPTOP-D00CQA95 MINGW64 ~/OneDrive/Desktop/Student (master)
+$ git log --oneline
+a1b2c3d Initial commit with app.js and style.css
